@@ -3,6 +3,6 @@
 <h3>List of available projects.</h3>
 <ul>
 <li>
-<a href="contype">The contype package</a>
+<a href="contype">contype</a>
 </li>
 </ul>
